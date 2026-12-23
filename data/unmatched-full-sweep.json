@@ -1,0 +1,1907 @@
+{
+  "generated_at": "2026-12-23 06:52 CST",
+  "total": 217,
+  "per_field": {
+    "title": 27,
+    "actors": 45,
+    "cover": 43,
+    "stills": 137,
+    "desc": 138,
+    "duration": 56,
+    "date": 71,
+    "maker": 72
+  },
+  "items": [
+    {
+      "code": "200GANA-1131",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "24NAD-009",
+      "missing": [
+        "actors",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "259LUXU-1041",
+      "missing": [
+        "desc",
+        "duration"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "259LUXU-752",
+      "missing": [
+        "desc",
+        "duration"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "28DDH-021",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "292MY-515",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "292MY-516",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "300MAAN-605",
+      "missing": [
+        "stills",
+        "desc",
+        "duration"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "ABF-270",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "ABF-323",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "ABF-340",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "AJBD-0001",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "AJBD-001",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "AKDLD-342",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "AKDLD-349",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ANKS-011",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "ANKS-016",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "ATKD-278",
+      "missing": [
+        "stills",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "AVFAN-06",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "BDMDS-006",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "BNDV-427",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "BUENA-116",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "BUENA-117",
+      "missing": [
+        "cover",
+        "stills",
+        "desc",
+        "duration"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "CAWD-932",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "COSH-127",
+      "missing": [
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "COSH-184",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "COSH-250",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "COSH-263",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "CP-39",
+      "missing": [
+        "actors",
+        "stills",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "DER-003",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "DFE-008",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "DV-1369",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "DV-323",
+      "missing": [
+        "stills",
+        "desc",
+        "duration"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "DV-345",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "DV-436",
+      "missing": [
+        "stills",
+        "desc",
+        "duration"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "DV-444",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ESK-258",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "FC2-PPV-1228911",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "FC2-PPV-1909090",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "FC2-PPV-3539251",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "FC2-PPV-4845406",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "FC2-PPV-4863830",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "FC2-PPV-4894535",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "FC2-PPV-4987976",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "FC2-PPV-584517",
+      "missing": [
+        "actors",
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "FHD-01",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "GANA-1131",
+      "missing": [
+        "desc",
+        "duration"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "GAREA-763",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "GIGP-072",
+      "missing": [
+        "title",
+        "desc",
+        "date",
+        "maker"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "GTTE-002",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "GYUTTO-246837",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "GYUTTO-249986",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "HHB-60",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "HITMA-095",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "HITMA-95",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "HODV-20383",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "HODV-21745",
+      "missing": [
+        "actors",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "HXAD-015",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "IESP-535",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "IP-051",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "IPSD-450",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "IPZ-441",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "JASNA-11",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "JUKD-201",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KK-107",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KUZULTX-114",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-043",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-053",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-074",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-095",
+      "missing": [
+        "stills",
+        "desc",
+        "duration"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-100",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-104",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-110",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-119",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-125",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-126",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-128",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-130",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-132",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-137",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-146",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-147",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-151",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-152",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-154",
+      "missing": [
+        "stills",
+        "desc",
+        "duration"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-155",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-156",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-161",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-164",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-167",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-172",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-179",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-181",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-185",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-189",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-190",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-215",
+      "missing": [
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "KV-230",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-232",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-239",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-240",
+      "missing": [
+        "cover",
+        "stills",
+        "duration"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-241",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-242",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-277",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-300",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-302",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-309",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-316",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-318",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-319",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-323",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "KV-327",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "LABLK-409",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "LTXJUR-791",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "LUXU-1041",
+      "missing": [
+        "desc",
+        "duration"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "LUXU-1673",
+      "missing": [
+        "title"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "MAAN-496",
+      "missing": [
+        "title"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "MAAN-691",
+      "missing": [
+        "title"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "MAAN-720",
+      "missing": [
+        "title"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "MDED-280",
+      "missing": [
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MDG-166",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MDS-040",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "MDS-579",
+      "missing": [
+        "maker"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "MGS-300",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MIAE-180",
+      "missing": [
+        "cover",
+        "stills",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MIDE-231",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MIDE-370",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MIDE-411",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MIDE-492",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MIDE-612",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MILD-963",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MINR-001",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "MIUM-567",
+      "missing": [
+        "title"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "MYFANS-01",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "NATR-267",
+      "missing": [
+        "desc",
+        "duration"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "NDR-001",
+      "missing": [
+        "actors"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "NDR-002",
+      "missing": [
+        "actors"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "NHDTA-821",
+      "missing": [
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "NTK-300",
+      "missing": [
+        "title"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "ONED-089",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ONED-152",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ONED-219",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ONED-293",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ONED-314",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ONED-388",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ONED-448",
+      "missing": [
+        "stills",
+        "desc",
+        "duration"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ONED-730",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "OPEN-0614",
+      "missing": [
+        "actors",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "PGD-481",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "POW-062",
+      "missing": [
+        "cover"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "PPPD-295",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "PZ-771",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "RBD-774",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "RED-156",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "RKL-653",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SAP-011",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SCUTE-438",
+      "missing": [
+        "stills",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDAB-045",
+      "missing": [
+        "cover",
+        "stills",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDAB-047",
+      "missing": [
+        "cover",
+        "stills",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDAB-049",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDAB-051",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDDE-096",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SDDE-355",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDDE-388",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDMS-001",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SDNM-011",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDNM-014",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDNM-016",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDNM-017",
+      "missing": [
+        "stills",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDNM-084",
+      "missing": [
+        "stills",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SDSI-002",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SJUQ-358",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SOE-011",
+      "missing": [
+        "desc",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SOE-069",
+      "missing": [
+        "desc",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SOE-121",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SOE-133",
+      "missing": [
+        "stills",
+        "desc",
+        "duration"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SOE-143",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SOE-155",
+      "missing": [
+        "desc",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SOE-233",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SOE-353",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SONS-022",
+      "missing": [
+        "title",
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SPSE-063",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SPSF-079",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SPSF-080",
+      "missing": [
+        "desc"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SPSF-092",
+      "missing": [
+        "title",
+        "desc",
+        "date"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SPSF-093",
+      "missing": [
+        "title",
+        "desc",
+        "date"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SPSF-094",
+      "missing": [
+        "title",
+        "desc",
+        "date"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SPSF-095",
+      "missing": [
+        "cover",
+        "stills",
+        "desc",
+        "duration"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "SPSG-002",
+      "missing": [
+        "title",
+        "stills",
+        "desc",
+        "date",
+        "maker"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "STAR-141",
+      "missing": [
+        "desc",
+        "duration"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "STAR-245",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "STAR-255",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "STAR-261",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "STAR-268",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "STARBD-409",
+      "missing": [
+        "title",
+        "actors",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "STARBD-467",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "START-896",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SVDVD-502",
+      "missing": [
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "SW-240",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "TEAM-060",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "UNC-13",
+      "missing": [
+        "actors",
+        "cover",
+        "stills",
+        "desc",
+        "duration",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "XV-163",
+      "missing": [
+        "title",
+        "stills",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "XV-234",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "XV-356",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "XV-463",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "XV-555",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "XV-566",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "XV-569",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "XV-588",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "XV-600",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "XV-611",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "XV-762",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "XV-771",
+      "missing": [
+        "stills",
+        "desc"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "XV-795",
+      "missing": [
+        "stills"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "YRZ-031",
+      "missing": [
+        "title",
+        "actors",
+        "date",
+        "maker"
+      ],
+      "not_found_both": true
+    },
+    {
+      "code": "ZNN-001",
+      "missing": [
+        "actors"
+      ],
+      "not_found_both": false
+    },
+    {
+      "code": "ZNN-004",
+      "missing": [
+        "actors"
+      ],
+      "not_found_both": false
+    }
+  ]
+}
