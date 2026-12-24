@@ -2,9 +2,9 @@
 
 - 生成时间：2026-12-23 06:52 CST
 - 口径：全库 11136 部，九项清单（标题/演员/封面/剧照/简介/时长/日期/片商/预告片）side tables 合并同 build_kv_v140.py；本表只收核心字段（除预告片直链）仍缺的片子，预告片直链缺失不入表。2026-12-23 全库全数据源扫完后生成（Eleven 06:51 立规，单独落表、每三天报数字）。
-- 总数：217 部
-- 各字段缺数：标题 27、演员 45、封面 43、剧照 137、简介 138、时长 56、日期 71、片商 72
-- 其中 avwikidb/avbase 两站未找到：149 部
+- 总数：233 部（2026-12-24 19:39 avwikidb 补查新增 16 部两站已查无）
+- 各字段缺数：标题 31、演员 49、封面 47、剧照 153、简介 143、时长 61、日期 75、片商 76
+- 其中 avwikidb/avbase 两站未找到：165 部
 
 | 番号 | 缺字段 | 两站未找到 |
 |---|---|---|
@@ -19,6 +19,7 @@
 | ABF-270 | desc | 否 |
 | ABF-323 | desc | 否 |
 | ABF-340 | desc | 否 |
+| ADZ-099 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | AJBD-0001 | actors,cover,stills,desc,duration,date,maker | 是 |
 | AJBD-001 | stills,desc | 是 |
 | AKDLD-342 | desc | 是 |
@@ -29,6 +30,7 @@
 | AVFAN-06 | actors,cover,stills,desc,duration,date,maker | 是 |
 | BDMDS-006 | stills | 是 |
 | BNDV-427 | title,actors,cover,stills,desc,duration,date,maker | 是 |
+| BNSPS-811 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | BUENA-116 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | BUENA-117 | cover,stills,desc,duration | 否 |
 | CAWD-932 | title,actors,cover,stills,desc,duration,date,maker | 是 |
@@ -69,6 +71,8 @@
 | IESP-535 | stills | 否 |
 | IP-051 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | IPSD-450 | title,actors,cover,stills,desc,duration,date,maker | 是 |
+| IPTD-796 | stills | 是 |
+| IPZ-227 | stills | 是 |
 | IPZ-441 | stills | 是 |
 | JASNA-11 | actors,cover,stills,desc,duration,date,maker | 是 |
 | JUKD-201 | stills,desc | 是 |
@@ -98,6 +102,8 @@
 | KV-161 | stills,desc | 是 |
 | KV-164 | stills,desc | 是 |
 | KV-167 | stills,desc | 是 |
+| KV-170 | stills,desc,duration | 是 |
+| KV-171 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | KV-172 | stills,desc | 是 |
 | KV-179 | stills,desc | 是 |
 | KV-181 | stills,desc | 是 |
@@ -141,6 +147,7 @@
 | MILD-963 | stills | 是 |
 | MINR-001 | desc | 是 |
 | MIUM-567 | title | 否 |
+| MYED-183 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | MYFANS-01 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | NATR-267 | desc,duration | 否 |
 | NDR-001 | actors | 否 |
@@ -172,6 +179,7 @@
 | SDDE-096 | stills,desc | 否 |
 | SDDE-355 | stills | 是 |
 | SDDE-388 | date,maker | 是 |
+| SDDE-395 | stills | 是 |
 | SDMS-001 | desc | 否 |
 | SDNM-011 | date,maker | 是 |
 | SDNM-014 | date,maker | 是 |
@@ -187,7 +195,15 @@
 | SOE-143 | stills | 是 |
 | SOE-155 | desc,date,maker | 是 |
 | SOE-233 | stills | 是 |
+| SOE-259 | stills | 是 |
 | SOE-353 | date,maker | 是 |
+| SOE-530 | stills | 是 |
+| SOE-546 | stills | 是 |
+| SOE-575 | stills | 是 |
+| SOE-591 | stills | 是 |
+| SOE-606 | stills | 是 |
+| SOE-621 | stills | 是 |
+| SOE-635 | stills | 是 |
 | SONS-022 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | SPSE-063 | desc | 否 |
 | SPSF-079 | desc | 否 |
