@@ -2,9 +2,9 @@
 
 - 生成时间：2026-12-23 06:52 CST
 - 口径：全库 11136 部，九项清单（标题/演员/封面/剧照/简介/时长/日期/片商/预告片）side tables 合并同 build_kv_v140.py；本表只收核心字段（除预告片直链）仍缺的片子，预告片直链缺失不入表。2026-12-23 全库全数据源扫完后生成（Eleven 06:51 立规，单独落表、每三天报数字）。
-- 总数：233 部（2026-12-24 19:39 avwikidb 补查新增 16 部两站已查无）
-- 各字段缺数：标题 31、演员 49、封面 47、剧照 153、简介 143、时长 61、日期 75、片商 76
-- 其中 avwikidb/avbase 两站未找到：165 部
+- 总数：231 部（2026-12-25 18:00 对齐：C组补齐移除9、两站未找到新增8）
+- 各字段缺数：title 27、actors 50、cover 47、stills 158、desc 145、duration 63、date 75、maker 76
+- 其中 avwikidb/avbase 两站未找到：175 部
 
 | 番号 | 缺字段 | 两站未找到 |
 |---|---|---|
@@ -24,6 +24,7 @@
 | AJBD-001 | stills,desc | 是 |
 | AKDLD-342 | desc | 是 |
 | AKDLD-349 | desc | 是 |
+| AKDLD-366 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | ANKS-011 | desc | 否 |
 | ANKS-016 | desc | 否 |
 | ATKD-278 | stills,date,maker | 是 |
@@ -46,6 +47,7 @@
 | DV-345 | stills | 是 |
 | DV-436 | stills,desc,duration | 是 |
 | DV-444 | stills | 是 |
+| DVDES-480 | stills | 是 |
 | ESK-258 | date,maker | 是 |
 | FC2-PPV-1228911 | actors,cover,stills,desc,duration,date,maker | 是 |
 | FC2-PPV-1909090 | actors,cover,stills,desc,duration,date,maker | 是 |
@@ -71,9 +73,14 @@
 | IESP-535 | stills | 否 |
 | IP-051 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | IPSD-450 | title,actors,cover,stills,desc,duration,date,maker | 是 |
+| IPTD-600 | stills | 是 |
+| IPTD-674 | stills | 是 |
 | IPTD-796 | stills | 是 |
+| IPTD-812 | stills | 是 |
+| IPTD-870 | stills | 是 |
 | IPZ-227 | stills | 是 |
 | IPZ-441 | stills | 是 |
+| IPZ-704 | stills | 是 |
 | JASNA-11 | actors,cover,stills,desc,duration,date,maker | 是 |
 | JUKD-201 | stills,desc | 是 |
 | KK-107 | stills | 否 |
@@ -129,9 +136,6 @@
 | LABLK-409 | actors,cover,stills,desc,duration,date,maker | 是 |
 | LTXJUR-791 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | LUXU-1041 | desc,duration | 否 |
-| LUXU-1673 | title | 否 |
-| MAAN-496 | title | 否 |
-| MAAN-691 | title | 否 |
 | MAAN-720 | title | 否 |
 | MDED-280 | stills,desc,duration,date,maker | 是 |
 | MDG-166 | title,actors,cover,stills,desc,duration,date,maker | 是 |
@@ -141,34 +145,31 @@
 | MIAE-180 | cover,stills,maker | 是 |
 | MIDE-231 | stills | 是 |
 | MIDE-370 | stills | 是 |
+| MIDE-381 | stills | 是 |
 | MIDE-411 | stills | 是 |
 | MIDE-492 | date,maker | 是 |
 | MIDE-612 | stills,desc | 是 |
 | MILD-963 | stills | 是 |
 | MINR-001 | desc | 是 |
-| MIUM-567 | title | 否 |
 | MYED-183 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | MYFANS-01 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | NATR-267 | desc,duration | 否 |
 | NDR-001 | actors | 否 |
 | NDR-002 | actors | 否 |
 | NHDTA-821 | maker | 是 |
-| NTK-300 | title | 否 |
 | ONED-089 | desc | 是 |
 | ONED-152 | stills,desc | 是 |
 | ONED-219 | stills,desc | 是 |
 | ONED-293 | stills,desc | 是 |
 | ONED-314 | stills,desc | 是 |
 | ONED-388 | stills,desc | 是 |
+| ONED-433 | stills,desc,duration | 是 |
 | ONED-448 | stills,desc,duration | 是 |
 | ONED-730 | stills | 是 |
 | OPEN-0614 | actors,stills,desc,duration,date,maker | 是 |
 | PGD-481 | stills | 是 |
-| POW-062 | cover | 否 |
-| PPPD-295 | date,maker | 是 |
 | PZ-771 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | RBD-774 | date,maker | 是 |
-| RED-156 | stills | 否 |
 | RKL-653 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | SAP-011 | stills | 否 |
 | SCUTE-438 | stills,date,maker | 是 |
@@ -187,6 +188,7 @@
 | SDNM-017 | stills,date,maker | 是 |
 | SDNM-084 | stills,date,maker | 是 |
 | SDSI-002 | desc | 是 |
+| SHKD-779 | stills | 是 |
 | SJUQ-358 | actors,cover,stills,desc,duration,date,maker | 是 |
 | SOE-011 | desc,date,maker | 是 |
 | SOE-069 | desc,date,maker | 是 |
@@ -204,6 +206,7 @@
 | SOE-606 | stills | 是 |
 | SOE-621 | stills | 是 |
 | SOE-635 | stills | 是 |
+| SOE-918 | stills | 是 |
 | SONS-022 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | SPSE-063 | desc | 否 |
 | SPSF-079 | desc | 否 |
@@ -226,15 +229,10 @@
 | TEAM-060 | stills | 是 |
 | UNC-13 | actors,cover,stills,desc,duration,date,maker | 是 |
 | XV-163 | title,stills,date,maker | 是 |
-| XV-234 | stills | 否 |
 | XV-356 | stills,desc | 是 |
 | XV-463 | stills | 是 |
-| XV-555 | stills | 否 |
 | XV-566 | stills | 是 |
-| XV-569 | stills | 否 |
 | XV-588 | stills | 否 |
-| XV-600 | stills | 否 |
-| XV-611 | stills | 否 |
 | XV-762 | stills,desc | 是 |
 | XV-771 | stills,desc | 是 |
 | XV-795 | stills | 是 |
