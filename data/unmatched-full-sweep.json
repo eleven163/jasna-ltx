@@ -1,14 +1,14 @@
 {
  "generated_at": "2026-12-23 06:52 CST",
- "total": 232,
+ "total": 229,
  "per_field": {
   "desc": 145,
   "actors": 50,
   "date": 75,
   "maker": 76,
   "duration": 63,
-  "stills": 155,
-  "title": 31,
+  "stills": 158,
+  "title": 27,
   "cover": 47
  },
  "items": [
@@ -386,6 +386,14 @@
    "not_found_both": true
   },
   {
+   "code": "DVDES-480",
+   "missing": [
+    "stills"
+   ],
+   "not_found_both": true,
+   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
+  },
+  {
    "code": "ESK-258",
    "missing": [
     "date",
@@ -503,14 +511,6 @@
     "maker"
    ],
    "not_found_both": true
-  },
-  {
-   "code": "GANA-1131",
-   "missing": [
-    "desc",
-    "duration"
-   ],
-   "not_found_both": false
   },
   {
    "code": "GAREA-763",
@@ -650,6 +650,14 @@
    "not_found_both": true
   },
   {
+   "code": "IPTD-600",
+   "missing": [
+    "stills"
+   ],
+   "not_found_both": true,
+   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
+  },
+  {
    "code": "IPTD-674",
    "missing": [
     "stills"
@@ -664,6 +672,22 @@
    "not_found_both": true
   },
   {
+   "code": "IPTD-812",
+   "missing": [
+    "stills"
+   ],
+   "not_found_both": true,
+   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
+  },
+  {
+   "code": "IPTD-870",
+   "missing": [
+    "stills"
+   ],
+   "not_found_both": true,
+   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
+  },
+  {
    "code": "IPZ-227",
    "missing": [
     "stills"
@@ -676,6 +700,14 @@
     "stills"
    ],
    "not_found_both": true
+  },
+  {
+   "code": "IPZ-704",
+   "missing": [
+    "stills"
+   ],
+   "not_found_both": true,
+   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
   },
   {
    "code": "JASNA-11",
@@ -704,7 +736,7 @@
     "stills"
    ],
    "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到剧照40张，DMM jp URL规律核不准（digital 47kk00107 404、mono 47kk107jp now_printing）未入剧照，两站查完stills仍缺待原文URL"
+   "note": "2026-12-25 18:00实查：DMM 60kk00107剧照全为同一占位图（2732B 90x122）未入，stills仍缺待原文"
   },
   {
    "code": "KUZULTX-114",
@@ -1130,31 +1162,7 @@
    "not_found_both": true
   },
   {
-   "code": "LUXU-1041",
-   "missing": [
-    "desc",
-    "duration"
-   ],
-   "not_found_both": false
-  },
-  {
-   "code": "MAAN-496",
-   "missing": [
-    "title"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到，标题原文值未随补查结果传回未入，两站查完title仍缺待原文"
-  },
-  {
-   "code": "MAAN-691",
-   "missing": [
-    "title"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到，标题原文值未随补查结果传回未入，两站查完title仍缺待原文"
-  },
-  {
-   "code": "MAAN-720",
+   "code": "300MAAN-720",
    "missing": [
     "title"
    ],
@@ -1237,6 +1245,14 @@
    "not_found_both": true
   },
   {
+   "code": "MIDE-381",
+   "missing": [
+    "stills"
+   ],
+   "not_found_both": true,
+   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
+  },
+  {
    "code": "MIDE-411",
    "missing": [
     "stills"
@@ -1272,14 +1288,6 @@
     "desc"
    ],
    "not_found_both": true
-  },
-  {
-   "code": "MIUM-567",
-   "missing": [
-    "title"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到，标题原文值未随补查结果传回未入，两站查完title仍缺待原文"
   },
   {
    "code": "MYED-183",
@@ -1337,14 +1345,6 @@
     "maker"
    ],
    "not_found_both": true
-  },
-  {
-   "code": "NTK-300",
-   "missing": [
-    "title"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到，标题原文值未随补查结果传回未入，两站查完title仍缺待原文"
   },
   {
    "code": "ONED-089",
@@ -1610,6 +1610,14 @@
    "not_found_both": true
   },
   {
+   "code": "SHKD-779",
+   "missing": [
+    "stills"
+   ],
+   "not_found_both": true,
+   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
+  },
+  {
    "code": "SJUQ-358",
    "missing": [
     "actors",
@@ -1742,6 +1750,14 @@
     "stills"
    ],
    "not_found_both": true
+  },
+  {
+   "code": "SOE-918",
+   "missing": [
+    "stills"
+   ],
+   "not_found_both": true,
+   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
   },
   {
    "code": "SONS-022",
@@ -1943,14 +1959,6 @@
    "not_found_both": true
   },
   {
-   "code": "XV-234",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到剧照40张，DMM jp URL规律核不准（digital 60xv系5位补零404、mono jp now_printing）未入剧照，两站查完stills仍缺待原文URL"
-  },
-  {
    "code": "XV-356",
    "missing": [
     "stills",
@@ -1966,14 +1974,6 @@
    "not_found_both": true
   },
   {
-   "code": "XV-555",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到剧照40张，DMM jp URL规律核不准（digital 60xv系5位补零404、mono jp now_printing）未入剧照，两站查完stills仍缺待原文URL"
-  },
-  {
    "code": "XV-566",
    "missing": [
     "stills"
@@ -1981,35 +1981,11 @@
    "not_found_both": true
   },
   {
-   "code": "XV-569",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到剧照40张，DMM jp URL规律核不准（digital 60xv系5位补零404、mono jp now_printing）未入剧照，两站查完stills仍缺待原文URL"
-  },
-  {
    "code": "XV-588",
    "missing": [
     "stills"
    ],
    "not_found_both": false
-  },
-  {
-   "code": "XV-600",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到剧照40张，DMM jp URL规律核不准（digital 60xv系5位补零404、mono jp now_printing）未入剧照，两站查完stills仍缺待原文URL"
-  },
-  {
-   "code": "XV-611",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase找到剧照40张，DMM jp URL规律核不准（digital 60xv系5位补零404、mono jp now_printing）未入剧照，两站查完stills仍缺待原文URL"
   },
   {
    "code": "XV-762",
@@ -2059,5 +2035,5 @@
    "not_found_both": false
   }
  ],
- "aligned_at": "2026-12-25 07:00 CST: +AKDLD-366/IPTD-674/ONED-433 both-not-found, -LUXU-1673/POW-062/PPPD-295/RED-156 core-complete"
+ "aligned_at": "2026-12-25 18:00 CST: -9 C组补齐(MAAN-496/691,MIUM-567,NTK-300,XV-234/555/569/600/611), +8两站未找到(IPTD-812/SHKD-779/SOE-918/IPTD-870/IPTD-600/IPZ-704/DVDES-480/MIDE-381), KK-107占位图未入保留"
 }
