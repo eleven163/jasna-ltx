@@ -1,15 +1,15 @@
 {
- "generated_at": "2026-12-23 06:52 CST",
- "total": 229,
+ "generated_at": "2026-12-26 08:00 CST",
+ "total": 182,
  "per_field": {
-  "desc": 145,
+  "title": 26,
   "actors": 50,
-  "date": 75,
-  "maker": 76,
-  "duration": 63,
-  "stills": 158,
-  "title": 27,
-  "cover": 47
+  "cover": 48,
+  "stills": 128,
+  "desc": 145,
+  "duration": 59,
+  "date": 49,
+  "maker": 53
  },
  "items": [
   {
@@ -75,27 +75,6 @@
    "not_found_both": false
   },
   {
-   "code": "ABF-270",
-   "missing": [
-    "desc"
-   ],
-   "not_found_both": false
-  },
-  {
-   "code": "ABF-323",
-   "missing": [
-    "desc"
-   ],
-   "not_found_both": false
-  },
-  {
-   "code": "ABF-340",
-   "missing": [
-    "desc"
-   ],
-   "not_found_both": false
-  },
-  {
    "code": "ADZ-099",
    "missing": [
     "title",
@@ -110,23 +89,15 @@
    "not_found_both": true
   },
   {
-   "code": "AJBD-0001",
-   "missing": [
-    "actors",
-    "cover",
-    "stills",
-    "desc",
-    "duration",
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
    "code": "AJBD-001",
    "missing": [
     "stills",
-    "desc"
+    "desc",
+    "actors",
+    "cover",
+    "duration",
+    "date",
+    "maker"
    ],
    "not_found_both": true
   },
@@ -176,9 +147,7 @@
   {
    "code": "ATKD-278",
    "missing": [
-    "stills",
-    "date",
-    "maker"
+    "stills"
    ],
    "not_found_both": true
   },
@@ -247,12 +216,41 @@
   {
    "code": "BUENA-117",
    "missing": [
-    "cover",
     "stills",
     "desc",
     "duration"
    ],
    "not_found_both": false
+  },
+  {
+   "code": "BUENA-166",
+   "missing": [
+    "cover",
+    "stills",
+    "desc",
+    "duration"
+   ],
+   "not_found_both": false,
+   "note": "2026-12-25 18:00两站实查后仍缺cover/stills/desc/duration，2026-12-26三天报数现算入表"
+  },
+  {
+   "code": "BUENA-183",
+   "missing": [
+    "cover",
+    "stills",
+    "desc",
+    "duration"
+   ],
+   "not_found_both": false,
+   "note": "2026-12-25 18:00两站实查后仍缺cover/stills/desc/duration，2026-12-26三天报数现算入表"
+  },
+  {
+   "code": "CAWB-106",
+   "missing": [
+    "actors"
+   ],
+   "not_found_both": false,
+   "note": "2026-12-25 18:00两站实查演员未特定，2026-12-26三天报数现算入表"
   },
   {
    "code": "CAWD-932",
@@ -275,7 +273,6 @@
     "stills",
     "desc",
     "duration",
-    "date",
     "maker"
    ],
    "not_found_both": true
@@ -332,23 +329,9 @@
    "not_found_both": true
   },
   {
-   "code": "DER-003",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": false
-  },
-  {
    "code": "DFE-008",
    "missing": [
     "stills",
-    "desc"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "DV-1369",
-   "missing": [
     "desc"
    ],
    "not_found_both": true
@@ -386,20 +369,12 @@
    "not_found_both": true
   },
   {
-   "code": "DVDES-480",
+   "code": "EQT-182",
    "missing": [
-    "stills"
+    "desc"
    ],
-   "not_found_both": true,
-   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
-  },
-  {
-   "code": "ESK-258",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
+   "not_found_both": false,
+   "note": "2026-12-24两站查完简介无可用原文，2026-12-26三天报数现算入表"
   },
   {
    "code": "FC2-PPV-1228911",
@@ -502,13 +477,9 @@
   {
    "code": "FHD-01",
    "missing": [
-    "actors",
     "cover",
     "stills",
-    "desc",
-    "duration",
-    "date",
-    "maker"
+    "desc"
    ],
    "not_found_both": true
   },
@@ -527,13 +498,6 @@
     "desc",
     "date",
     "maker"
-   ],
-   "not_found_both": false
-  },
-  {
-   "code": "GTTE-002",
-   "missing": [
-    "desc"
    ],
    "not_found_both": false
   },
@@ -579,19 +543,6 @@
    "not_found_both": true
   },
   {
-   "code": "HITMA-95",
-   "missing": [
-    "actors",
-    "cover",
-    "stills",
-    "desc",
-    "duration",
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
    "code": "HODV-20383",
    "missing": [
     "stills"
@@ -601,16 +552,7 @@
   {
    "code": "HODV-21745",
    "missing": [
-    "actors",
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "HXAD-015",
-   "missing": [
-    "desc"
+    "actors"
    ],
    "not_found_both": true
   },
@@ -648,66 +590,6 @@
     "maker"
    ],
    "not_found_both": true
-  },
-  {
-   "code": "IPTD-600",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true,
-   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
-  },
-  {
-   "code": "IPTD-674",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "IPTD-796",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "IPTD-812",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true,
-   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
-  },
-  {
-   "code": "IPTD-870",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true,
-   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
-  },
-  {
-   "code": "IPZ-227",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "IPZ-441",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "IPZ-704",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true,
-   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
   },
   {
    "code": "JASNA-11",
@@ -1162,20 +1044,11 @@
    "not_found_both": true
   },
   {
-   "code": "300MAAN-720",
-   "missing": [
-    "title"
-   ],
-   "not_found_both": false,
-   "note": "2026-12-24 20:50 avbase未找到（avwikidb此前找到），两站查完title仍缺"
-  },
-  {
    "code": "MDED-280",
    "missing": [
     "stills",
     "desc",
     "duration",
-    "date",
     "maker"
    ],
    "not_found_both": true
@@ -1231,43 +1104,6 @@
    "not_found_both": true
   },
   {
-   "code": "MIDE-231",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "MIDE-370",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "MIDE-381",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true,
-   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
-  },
-  {
-   "code": "MIDE-411",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "MIDE-492",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
    "code": "MIDE-612",
    "missing": [
     "stills",
@@ -1276,18 +1112,22 @@
    "not_found_both": true
   },
   {
-   "code": "MILD-963",
+   "code": "MSZ-032",
    "missing": [
-    "stills"
+    "stills",
+    "desc",
+    "duration"
    ],
-   "not_found_both": true
+   "not_found_both": false,
+   "note": "2026-12-24两站查完仍缺stills/desc/duration，2026-12-26三天报数现算入表"
   },
   {
-   "code": "MINR-001",
+   "code": "MVSD-692",
    "missing": [
     "desc"
    ],
-   "not_found_both": true
+   "not_found_both": false,
+   "note": "2026-12-24两站查完简介无源，2026-12-26三天报数现算入表"
   },
   {
    "code": "MYED-183",
@@ -1318,14 +1158,6 @@
    "not_found_both": true
   },
   {
-   "code": "NATR-267",
-   "missing": [
-    "desc",
-    "duration"
-   ],
-   "not_found_both": false
-  },
-  {
    "code": "NDR-001",
    "missing": [
     "actors"
@@ -1338,13 +1170,6 @@
     "actors"
    ],
    "not_found_both": false
-  },
-  {
-   "code": "NHDTA-821",
-   "missing": [
-    "maker"
-   ],
-   "not_found_both": true
   },
   {
    "code": "ONED-089",
@@ -1396,9 +1221,7 @@
   {
    "code": "ONED-433",
    "missing": [
-    "stills",
-    "desc",
-    "duration"
+    "desc"
    ],
    "not_found_both": true
   },
@@ -1408,13 +1231,6 @@
     "stills",
     "desc",
     "duration"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "ONED-730",
-   "missing": [
-    "stills"
    ],
    "not_found_both": true
   },
@@ -1431,11 +1247,12 @@
    "not_found_both": true
   },
   {
-   "code": "PGD-481",
+   "code": "OSYABC-036",
    "missing": [
-    "stills"
+    "desc"
    ],
-   "not_found_both": true
+   "not_found_both": false,
+   "note": "2026-12-24两站查完简介无源，2026-12-26三天报数现算入表"
   },
   {
    "code": "PZ-771",
@@ -1452,12 +1269,20 @@
    "not_found_both": true
   },
   {
-   "code": "RBD-774",
+   "code": "REAL-108",
    "missing": [
-    "date",
-    "maker"
+    "desc"
    ],
-   "not_found_both": true
+   "not_found_both": false,
+   "note": "2026-12-24两站查完简介无源，2026-12-26三天报数现算入表"
+  },
+  {
+   "code": "REAL-147",
+   "missing": [
+    "desc"
+   ],
+   "not_found_both": false,
+   "note": "2026-12-24两站查完简介无源，2026-12-26三天报数现算入表"
   },
   {
    "code": "RKL-653",
@@ -1474,17 +1299,9 @@
    "not_found_both": true
   },
   {
-   "code": "SAP-011",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": false
-  },
-  {
    "code": "SCUTE-438",
    "missing": [
     "stills",
-    "date",
     "maker"
    ],
    "not_found_both": true
@@ -1503,15 +1320,6 @@
    "missing": [
     "cover",
     "stills",
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SDAB-049",
-   "missing": [
-    "date",
     "maker"
    ],
    "not_found_both": true
@@ -1539,21 +1347,6 @@
    "not_found_both": true
   },
   {
-   "code": "SDDE-388",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SDDE-395",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
    "code": "SDMS-001",
    "missing": [
     "desc"
@@ -1561,44 +1354,16 @@
    "not_found_both": false
   },
   {
-   "code": "SDNM-011",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SDNM-014",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SDNM-016",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
    "code": "SDNM-017",
    "missing": [
-    "stills",
-    "date",
-    "maker"
+    "stills"
    ],
    "not_found_both": true
   },
   {
    "code": "SDNM-084",
    "missing": [
-    "stills",
-    "date",
-    "maker"
+    "stills"
    ],
    "not_found_both": true
   },
@@ -1608,14 +1373,6 @@
     "desc"
    ],
    "not_found_both": true
-  },
-  {
-   "code": "SHKD-779",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true,
-   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
   },
   {
    "code": "SJUQ-358",
@@ -1633,18 +1390,14 @@
   {
    "code": "SOE-011",
    "missing": [
-    "desc",
-    "date",
-    "maker"
+    "desc"
    ],
    "not_found_both": true
   },
   {
    "code": "SOE-069",
    "missing": [
-    "desc",
-    "date",
-    "maker"
+    "desc"
    ],
    "not_found_both": true
   },
@@ -1658,106 +1411,25 @@
   {
    "code": "SOE-133",
    "missing": [
-    "stills",
-    "desc",
-    "duration"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-143",
-   "missing": [
-    "stills"
+    "desc"
    ],
    "not_found_both": true
   },
   {
    "code": "SOE-155",
    "missing": [
-    "desc",
-    "date",
-    "maker"
+    "desc"
    ],
    "not_found_both": true
   },
   {
-   "code": "SOE-233",
+   "code": "SOE-624",
    "missing": [
-    "stills"
+    "stills",
+    "desc"
    ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-259",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-353",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-530",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-546",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-575",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-591",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-606",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-621",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-635",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "SOE-918",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true,
-   "note": "2026-12-25 18:00真实浏览器avwikidb→avbase两站未找到"
+   "not_found_both": false,
+   "note": "2026-12-25 18:00两站实查stills/desc无，2026-12-26三天报数现算入表"
   },
   {
    "code": "SONS-022",
@@ -1845,40 +1517,7 @@
   {
    "code": "STAR-141",
    "missing": [
-    "desc",
-    "duration"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "STAR-245",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "STAR-255",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "STAR-261",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
-   "code": "STAR-268",
-   "missing": [
-    "date",
-    "maker"
+    "desc"
    ],
    "not_found_both": true
   },
@@ -1914,14 +1553,6 @@
    "not_found_both": true
   },
   {
-   "code": "SVDVD-502",
-   "missing": [
-    "date",
-    "maker"
-   ],
-   "not_found_both": true
-  },
-  {
    "code": "SW-240",
    "missing": [
     "stills"
@@ -1947,6 +1578,14 @@
     "maker"
    ],
    "not_found_both": true
+  },
+  {
+   "code": "VRXS-200",
+   "missing": [
+    "desc"
+   ],
+   "not_found_both": false,
+   "note": "2026-12-24两站查完简介无可用原文，2026-12-26三天报数现算入表"
   },
   {
    "code": "XV-163",
@@ -2004,13 +1643,6 @@
    "not_found_both": true
   },
   {
-   "code": "XV-795",
-   "missing": [
-    "stills"
-   ],
-   "not_found_both": true
-  },
-  {
    "code": "YRZ-031",
    "missing": [
     "title",
@@ -2033,7 +1665,166 @@
     "actors"
    ],
    "not_found_both": false
+  },
+  {
+   "code": "HHD-800",
+   "missing": [
+    "title",
+    "actors",
+    "cover",
+    "stills",
+    "desc",
+    "duration",
+    "date",
+    "maker"
+   ],
+   "not_found_both": true
+  },
+  {
+   "code": "IPTD-19",
+   "missing": [
+    "title",
+    "actors",
+    "cover",
+    "stills",
+    "desc",
+    "duration",
+    "date",
+    "maker"
+   ],
+   "not_found_both": true
+  },
+  {
+   "code": "IPX-6974",
+   "missing": [
+    "title",
+    "actors",
+    "cover",
+    "stills",
+    "desc",
+    "duration",
+    "date",
+    "maker"
+   ],
+   "not_found_both": true
+  },
+  {
+   "code": "KUZU-114",
+   "missing": [
+    "title",
+    "actors",
+    "cover",
+    "stills",
+    "desc",
+    "duration",
+    "date",
+    "maker"
+   ],
+   "not_found_both": true
+  },
+  {
+   "code": "LAHND-783",
+   "missing": [
+    "title",
+    "actors",
+    "cover",
+    "stills",
+    "desc",
+    "duration",
+    "date",
+    "maker"
+   ],
+   "not_found_both": true
+  },
+  {
+   "code": "LAIPX-724",
+   "missing": [
+    "title",
+    "actors",
+    "cover",
+    "stills",
+    "desc",
+    "duration",
+    "date",
+    "maker"
+   ],
+   "not_found_both": true
+  },
+  {
+   "code": "LASNOS-161",
+   "missing": [
+    "title",
+    "actors",
+    "cover",
+    "stills",
+    "desc",
+    "duration",
+    "date",
+    "maker"
+   ],
+   "not_found_both": true
+  },
+  {
+   "code": "KV-194",
+   "missing": [
+    "title",
+    "actors",
+    "cover",
+    "stills",
+    "desc",
+    "duration",
+    "date",
+    "maker"
+   ],
+   "not_found_both": true
   }
  ],
- "aligned_at": "2026-12-25 18:00 CST: -9 C组补齐(MAAN-496/691,MIUM-567,NTK-300,XV-234/555/569/600/611), +8两站未找到(IPTD-812/SHKD-779/SOE-918/IPTD-870/IPTD-600/IPZ-704/DVDES-480/MIDE-381), KK-107占位图未入保留"
+ "aligned_at": "2026-12-26 08:00 CST三天报数现算：全库12091，核心缺226=本表184+2026-12-26新入库未跑完浏览器两站42（不计入本表，队列待18:00）；上次表头231含GANA-1131/LUXU-1041两行前缀别名重复，JSON实际229，本次184较实际229减少45（56部核心已补齐移除、11部此前两站已查仍缺补入表）；两站未找到175→127",
+ "library_total": 12091,
+ "core_missing_total": 226,
+ "excluded_new_not_finished": [
+  "ADN-308",
+  "CNSTV-59",
+  "DCOL-57",
+  "ENE-4",
+  "ENE-6",
+  "ENE-7",
+  "HHD-800",
+  "HUNTC-141",
+  "HUNTC-556",
+  "ID-42",
+  "IKUIKU-11",
+  "IPTD-19",
+  "IPX-6974",
+  "JAC-40",
+  "JAC-58",
+  "JAC-59",
+  "JNT-22",
+  "JNT-35",
+  "JNT-67",
+  "KUZU-114",
+  "KV-295",
+  "KV-329",
+  "LAHND-783",
+  "LAIPX-724",
+  "LAS-28",
+  "LASNOS-161",
+  "MAAN-728",
+  "MIMK-305",
+  "MIUM-121",
+  "MIUM-1409",
+  "MYWIFE-44",
+  "MYWIFE-88",
+  "NDH-18",
+  "QSUP-8",
+  "SGK-79",
+  "SGK-81",
+  "SIMM-698",
+  "SIS-1",
+  "SPSC-92",
+  "TEN-54",
+  "DSAM-030",
+  "NPJS-296"
+ ],
+ "not_found_both_total": 127
 }
