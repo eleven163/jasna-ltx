@@ -1,10 +1,11 @@
 # 一条龙全数据源匹配不到（核心资料仍缺）
 
-- 生成时间：2026-12-26 08:00 CST
-- 口径：全库 12091 部，九项清单（标题/演员/封面/剧照/简介/时长/日期/片商/预告片）side tables 合并同 build_kv_v140.py；本表只收核心字段（除预告片直链）仍缺、且已跑完一条龙流程的片子，预告片直链缺失不入表。2026-12-26 新入库未跑完浏览器 avwikidb/avbase 两站的 42 部不计入本表（在 browser-gap-queue 待 18:00），全库核心缺共 226 部 = 本表 184 + 未跑完 42。
-- 总数：184 部（上次表头 231 含 GANA-1131/LUXU-1041 两行前缀别名重复，JSON 实际 229；本次较实际 229 减少 45：56 部核心已补齐移除、11 部此前两站已查仍缺补入表）
-- 各字段缺数：title 26、actors 50、cover 48、stills 128、desc 145、duration 59、date 49、maker 53
-- 其中 avwikidb/avbase 两站未找到：127 部（上次 175 部，减少 48）
+- 生成时间：2026-12-29 08:00 CST
+- 口径：全库 served 12695 部（本地 12726，build_kv_v140.py 别名/变体守卫合并后），九项清单（标题/演员/封面/剧照/简介/时长/日期/片商/预告片）side tables 合并同 build_kv_v140.py；本表只收核心字段（除预告片直链）仍缺、且已跑完一条龙流程的片子，预告片直链缺失不入表。新入库未跑完流程 0 部。九项全齐 11799 + 仅缺预告片 695 + 核心缺 201 = 12695。
+- 注：07:00 简报 served 核心缺 192 排除了 9 部 FC2 壳，本表按立规口径（含上次表已收的 8 部）含这 9 部，故 201 比 192 多 9。
+- 总数：201 部（上次表头 182、MD 182 行，JSON 实际 190 行；本次较实际 190 增加 11：新入 18、核心补齐移除 7）
+- 各字段缺数：title 27、actors 59、cover 59、stills 139、desc 165、duration 71、date 55、maker 62
+- 其中 avwikidb/avbase 两站未找到：133 部（上次 JSON 实际 133 部，持平；表头记 127）；browser-gap-queue 保留项 68 部（两站无源不重复查，下表记否）
 
 | 番号 | 缺字段 | 两站未找到 |
 |---|---|---|
@@ -16,12 +17,12 @@
 | 292MY-515 | desc | 否 |
 | 292MY-516 | desc | 否 |
 | 300MAAN-605 | stills,desc,duration | 否 |
+| ADN-308 | cover,desc | 否 |
 | ADZ-099 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | AJBD-001 | stills,desc | 是 |
 | AKDLD-342 | desc | 是 |
 | AKDLD-349 | desc | 是 |
 | AKDLD-366 | title,actors,cover,stills,desc,duration,date,maker | 是 |
-| ANKS-011 | desc | 否 |
 | ANKS-016 | desc | 否 |
 | ATKD-278 | stills | 是 |
 | AVFAN-06 | actors,cover,stills,desc,duration,date,maker | 是 |
@@ -30,8 +31,8 @@
 | BNSPS-811 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | BUENA-116 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | BUENA-117 | stills,desc,duration | 否 |
-| BUENA-166 | cover,stills,desc,duration | 否 |
-| BUENA-183 | cover,stills,desc,duration | 否 |
+| BUENA-166 | desc,duration | 否 |
+| BUENA-183 | desc,duration | 否 |
 | CAWB-106 | actors | 否 |
 | CAWD-932 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | COSH-127 | cover,stills,desc,duration,maker | 是 |
@@ -39,6 +40,7 @@
 | COSH-250 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | COSH-263 | actors,cover,stills,desc,duration,date,maker | 是 |
 | CP-39 | actors,stills,duration,date,maker | 是 |
+| DCOL-57 | desc | 否 |
 | DFE-008 | stills,desc | 是 |
 | DV-323 | stills,desc,duration | 是 |
 | DV-345 | stills | 是 |
@@ -49,25 +51,29 @@
 | FC2-PPV-1909090 | actors,cover,stills,desc,duration,date,maker | 是 |
 | FC2-PPV-3539251 | actors,cover,stills,desc,duration,date,maker | 是 |
 | FC2-PPV-4845406 | actors,cover,stills,desc,duration,date,maker | 是 |
+| FC2-PPV-4848537 | title,actors,cover,stills,desc,duration,date,maker | 否 |
 | FC2-PPV-4863830 | actors,cover,stills,desc,duration,date,maker | 是 |
 | FC2-PPV-4894535 | actors,cover,stills,desc,duration,date,maker | 是 |
 | FC2-PPV-4987976 | actors,cover,stills,desc,duration,date | 是 |
 | FC2-PPV-584517 | actors,stills | 是 |
 | FHD-01 | cover,stills,desc | 是 |
 | GAREA-763 | stills,desc | 是 |
-| GIGP-072 | title,desc,date,maker | 否 |
+| GIGP-072 | desc | 否 |
 | GYUTTO-246837 | stills | 否 |
 | GYUTTO-249986 | stills | 否 |
 | HHB-60 | actors,cover,stills,desc,duration,date,maker | 是 |
-| HITMA-095 | title,actors,cover,stills,desc,duration,date,maker | 是 |
+| HHD-800 | title,actors,cover,stills,desc,duration,date,maker | 是 |
+| HITMA-095 | actors,cover,stills,desc,duration,date,maker | 是 |
 | HODV-20383 | stills | 是 |
 | HODV-21745 | actors | 是 |
 | IESP-535 | stills | 否 |
 | IP-051 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | IPSD-450 | title,actors,cover,stills,desc,duration,date,maker | 是 |
+| IPTD-19 | cover,stills,desc,duration,maker | 是 |
+| IPX-6974 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | JASNA-11 | actors,cover,stills,desc,duration,date,maker | 是 |
 | JUKD-201 | stills,desc | 是 |
-| KK-107 | stills | 否 |
+| KUZU-114 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | KUZULTX-114 | actors,cover,stills,desc,duration,date,maker | 是 |
 | KV-043 | stills,desc | 是 |
 | KV-053 | stills,desc | 是 |
@@ -101,14 +107,16 @@
 | KV-185 | stills,desc | 是 |
 | KV-189 | stills,desc | 是 |
 | KV-190 | stills,desc | 是 |
+| KV-194 | stills,desc,duration | 是 |
 | KV-215 | cover,stills,desc,duration,maker | 是 |
 | KV-230 | desc | 否 |
 | KV-232 | desc | 否 |
 | KV-239 | desc | 否 |
-| KV-240 | cover,stills,duration | 否 |
 | KV-241 | desc | 否 |
 | KV-242 | desc | 否 |
 | KV-277 | desc | 否 |
+| KV-290 | desc | 否 |
+| KV-295 | desc | 否 |
 | KV-300 | desc | 否 |
 | KV-302 | desc | 否 |
 | KV-309 | desc | 否 |
@@ -117,12 +125,15 @@
 | KV-319 | desc | 否 |
 | KV-323 | desc | 否 |
 | KV-327 | desc | 否 |
+| KV-329 | stills,desc | 否 |
 | LABLK-409 | actors,cover,stills,desc,duration,date,maker | 是 |
+| LAHND-783 | title,actors,cover,stills,desc,duration,date,maker | 是 |
+| LAIPX-724 | title,actors,cover,stills,desc,duration,date,maker | 是 |
+| LASNOS-161 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | LTXJUR-791 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | MDED-280 | stills,desc,duration,maker | 是 |
 | MDG-166 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | MDS-040 | stills | 否 |
-| MDS-579 | maker | 否 |
 | MGS-300 | actors,cover,stills,desc,duration,date,maker | 是 |
 | MIAE-180 | cover,stills,maker | 是 |
 | MIDE-612 | stills,desc | 是 |
@@ -130,7 +141,8 @@
 | MVSD-692 | desc | 否 |
 | MYED-183 | title,actors,cover,stills,desc,duration,date,maker | 是 |
 | MYFANS-01 | title,actors,cover,stills,desc,duration,date,maker | 是 |
-| NDR-001 | actors | 否 |
+| MYWIFE-44 | cover | 否 |
+| MYWIFE-88 | cover | 否 |
 | NDR-002 | actors | 否 |
 | ONED-089 | desc | 是 |
 | ONED-152 | stills,desc | 是 |
@@ -157,24 +169,33 @@
 | SDNM-084 | stills | 是 |
 | SDSI-002 | desc | 是 |
 | SJUQ-358 | actors,cover,stills,desc,duration,date,maker | 是 |
+| SNOS-466 | actors,cover,stills,desc,duration,date,maker | 否 |
+| SNOS-479 | actors,cover,stills,desc,duration,date,maker | 否 |
+| SNOS-480 | actors,cover,stills,desc,duration,date,maker | 否 |
 | SOE-011 | desc | 是 |
 | SOE-069 | desc | 是 |
+| SOE-079 | desc | 否 |
 | SOE-121 | stills | 是 |
 | SOE-133 | desc | 是 |
 | SOE-155 | desc | 是 |
 | SOE-624 | stills,desc | 否 |
 | SONS-022 | title,actors,cover,stills,desc,duration,date,maker | 是 |
+| SPSC-92 | stills,desc | 否 |
+| SPSD-22 | desc | 否 |
 | SPSE-063 | desc | 否 |
 | SPSF-079 | desc | 否 |
 | SPSF-080 | desc | 否 |
-| SPSF-092 | title,desc,date | 否 |
-| SPSF-093 | title,desc,date | 否 |
-| SPSF-094 | title,desc,date | 否 |
-| SPSF-095 | cover,stills,desc,duration | 否 |
-| SPSG-002 | title,stills,desc,date,maker | 否 |
+| SPSF-092 | desc | 否 |
+| SPSF-094 | desc | 否 |
+| SPSF-095 | desc | 否 |
+| SPSG-002 | stills,desc | 否 |
+| SPSG-003 | stills,desc,duration | 否 |
 | STAR-141 | desc | 是 |
 | STARBD-409 | title,actors,duration,date,maker | 是 |
 | STARBD-467 | stills | 是 |
+| START-688 | actors,cover,stills,desc,duration,date,maker | 否 |
+| START-700 | actors,cover,stills,desc,duration,date,maker | 否 |
+| START-713 | actors,cover,stills,desc,duration,date,maker | 否 |
 | START-896 | actors,cover,stills,desc,duration,date,maker | 是 |
 | SW-240 | stills | 是 |
 | TEAM-060 | stills | 是 |
@@ -189,4 +210,3 @@
 | XV-771 | stills,desc | 是 |
 | YRZ-031 | title,actors,date,maker | 是 |
 | ZNN-001 | actors | 否 |
-| ZNN-004 | actors | 否 |
